@@ -1,7 +1,7 @@
 -- 1280. Students and Examinations
 -- Difficulty: Easy
 -- https://leetcode.com/problems/students-and-examinations/
--- Runtime: 762 ms | Memory: 0B
+-- Runtime: 935 ms | Memory: 0B
 
 # Write your MySQL query statement below
 SELECT s.student_id,
