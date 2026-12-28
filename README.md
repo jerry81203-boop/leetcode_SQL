@@ -7,13 +7,14 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**2 solved**  ·  Easy: 2
+**3 solved**  ·  Easy: 3
 
-**Languages:** SQL (2)
+**Languages:** SQL (3)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
 | 577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | Easy | [SQL](easy/0577-employee-bonus.sql) |
+| 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | [SQL](easy/1280-students-and-examinations.sql) |
 | 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
 <!-- STATS:END -->
 
