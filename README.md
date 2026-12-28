@@ -7,10 +7,13 @@ problem-solving patterns.
 ## Progress
 
 <!-- STATS:START -->
-**0 solved**
+**1 solved**  ·  Easy: 1
+
+**Languages:** SQL (1)
 
 | # | Problem | Difficulty | Solution |
 |--:|---------|:----------:|----------|
+| 1661 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [SQL](easy/1661-average-time-of-process-per-machine.sql) |
 <!-- STATS:END -->
 
 ## How this repo is organized
